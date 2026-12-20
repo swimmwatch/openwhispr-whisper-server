@@ -24,7 +24,7 @@ jobs:
       uses: ./.github/actions/ci-config
 
     - name: Set up pinned Docker with OCI image store
-      uses: docker/setup-docker-action@7ec28a010822b4626af4874f9448a4b05ac6f3e5
+      uses: docker/setup-docker-action@73d4724fbf5a35e09681793722cf06186c27f833
       with:
         version: ${{ env.CI_DOCKER_VERSION }}
         set-host: 'true'
